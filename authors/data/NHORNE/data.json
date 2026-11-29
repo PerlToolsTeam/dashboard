@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-11-29T07:13:11Z",
+   "gathered_at" : "2026-11-29T20:26:00Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -111,17 +111,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-19",
+         "date" : "2026-11-29",
          "dist" : "App-FileSync",
          "insecure_repo" : false,
-         "name" : "App-FileSync-0.002.2",
+         "name" : "App-FileSync-0.003.0",
          "repo" : "https://github.com/nigelhorne/App-FileSync",
          "repo_def_branch" : "master",
          "repo_name" : "App-FileSync",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.002.2"
+         "ver" : "0.003.0"
       },
       {
          "auth" : "NHORNE",
@@ -2985,17 +2985,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-28",
+         "date" : "2026-11-29",
          "dist" : "Music-NWC2MusicXML",
          "insecure_repo" : false,
-         "name" : "Music-NWC2MusicXML-0.003.1",
+         "name" : "Music-NWC2MusicXML-0.003.2",
          "repo" : "https://github.com/nigelhorne/NWC2MusicXML",
          "repo_def_branch" : "master",
          "repo_name" : "NWC2MusicXML",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.003.1"
+         "ver" : "0.003.2"
       },
       {
          "auth" : "NHORNE",
