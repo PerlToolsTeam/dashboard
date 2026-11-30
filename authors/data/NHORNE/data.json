@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-11-29T20:26:00Z",
+   "gathered_at" : "2026-11-30T08:01:21Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -1063,17 +1063,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2025-11-04",
+         "date" : "2026-11-30",
          "dist" : "Data-Random-String-Matches",
          "insecure_repo" : false,
-         "name" : "Data-Random-String-Matches-0.04",
+         "name" : "Data-Random-String-Matches-0.05",
          "repo" : "https://github.com/nigelhorne/Data-Random-String-Matches",
          "repo_def_branch" : "master",
          "repo_name" : "Data-Random-String-Matches",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.04"
+         "ver" : "0.05"
       },
       {
          "auth" : "NHORNE",
@@ -3907,17 +3907,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-24",
+         "date" : "2026-11-30",
          "dist" : "Web-VWF",
          "insecure_repo" : false,
-         "name" : "Web-VWF-0.004.1",
+         "name" : "Web-VWF-0.004.2",
          "repo" : "https://github.com/nigelhorne/Web-VWF",
          "repo_def_branch" : "master",
          "repo_name" : "Web-VWF",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.004.1"
+         "ver" : "0.004.2"
       },
       {
          "auth" : "NHORNE",
