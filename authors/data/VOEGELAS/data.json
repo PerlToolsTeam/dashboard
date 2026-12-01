@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-11-30T08:01:40Z",
+   "gathered_at" : "2026-12-01T01:50:46Z",
    "modules" : [
       {
          "auth" : "VOEGELAS",
@@ -198,17 +198,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2024-06-09",
+         "date" : "2026-11-30",
          "dist" : "Mail-Exim-ACL-Attachments",
          "insecure_repo" : false,
-         "name" : "Mail-Exim-ACL-Attachments-1.006",
+         "name" : "Mail-Exim-ACL-Attachments-1.007",
          "repo" : "https://github.com/voegelas/Mail-Exim-ACL-Attachments",
          "repo_def_branch" : "main",
          "repo_name" : "Mail-Exim-ACL-Attachments",
          "repo_owner" : "voegelas",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.006"
+         "ver" : "1.007"
       },
       {
          "auth" : "VOEGELAS",
@@ -227,17 +227,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2025-02-26",
+         "date" : "2026-11-30",
          "dist" : "Mail-Exim-ACL-Geolocation",
          "insecure_repo" : false,
-         "name" : "Mail-Exim-ACL-Geolocation-1.005",
+         "name" : "Mail-Exim-ACL-Geolocation-1.006",
          "repo" : "https://github.com/voegelas/Mail-Exim-ACL-Geolocation",
          "repo_def_branch" : "main",
          "repo_name" : "Mail-Exim-ACL-Geolocation",
          "repo_owner" : "voegelas",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.005"
+         "ver" : "1.006"
       },
       {
          "auth" : "VOEGELAS",

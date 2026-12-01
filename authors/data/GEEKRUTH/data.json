@@ -29,7 +29,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-11-30T08:01:18Z",
+   "gathered_at" : "2026-12-01T01:50:26Z",
    "modules" : [
       {
          "auth" : "GEEKRUTH",
@@ -213,6 +213,30 @@
       },
       {
          "auth" : "GEEKRUTH",
+         "bugtracker" : "https://codeberg.org/GeekRuthie/Dancer2-Plugin-HTMX/issues",
+         "ci" : {
+            "cirrus_task_names" : [],
+            "gh_workflow_files" : [],
+            "gh_workflow_names" : [],
+            "use_appveyor" : 0,
+            "use_cirrus" : 0,
+            "use_codecov" : 0,
+            "use_coveralls" : 0,
+            "use_gh_actions" : 0,
+            "use_travis" : 0,
+            "use_travis_com" : 0
+         },
+         "date" : "2026-11-30",
+         "dist" : "Dancer2-Plugin-HTMX",
+         "insecure_repo" : false,
+         "name" : "Dancer2-Plugin-HTMX-0.0001",
+         "repo" : "https://codeberg.org/GeekRuthie/Dancer2-Plugin-HTMX",
+         "repo_type" : "Git",
+         "uses_rt" : false,
+         "ver" : "0.0001"
+      },
+      {
+         "auth" : "GEEKRUTH",
          "bugtracker" : "https://gitlab.com/GeekRuthie/Dancer2-Plugin-HostSpecificRoute/-/issues",
          "ci" : {
             "cirrus_task_names" : [],
@@ -372,14 +396,14 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-09-24",
+         "date" : "2026-11-30",
          "dist" : "Dist-Zilla-PluginBundle-GEEKRUTH",
          "insecure_repo" : false,
-         "name" : "Dist-Zilla-PluginBundle-GEEKRUTH-4.0004",
+         "name" : "Dist-Zilla-PluginBundle-GEEKRUTH-4.0101",
          "repo" : "https://codeberg.org/GeekRuthie/Dist-Zilla-PluginBundle-GEEKRUTH",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "4.0004"
+         "ver" : "4.0101"
       },
       {
          "auth" : "GEEKRUTH",

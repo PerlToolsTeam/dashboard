@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-11-30T08:01:21Z",
+   "gathered_at" : "2026-12-01T01:50:28Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -111,17 +111,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-29",
+         "date" : "2026-11-30",
          "dist" : "App-FileSync",
          "insecure_repo" : false,
-         "name" : "App-FileSync-0.003.0",
+         "name" : "App-FileSync-0.003.1",
          "repo" : "https://github.com/nigelhorne/App-FileSync",
          "repo_def_branch" : "master",
          "repo_name" : "App-FileSync",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.003.0"
+         "ver" : "0.003.1"
       },
       {
          "auth" : "NHORNE",
@@ -744,17 +744,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-27",
+         "date" : "2026-11-30",
          "dist" : "Class-Shared",
          "insecure_repo" : false,
-         "name" : "Class-Shared-0.001.0",
+         "name" : "Class-Shared-0.001.1",
          "repo" : "https://github.com/nigelhorne/Class-Shared",
          "repo_def_branch" : "master",
          "repo_name" : "Class-Shared",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.001.0"
+         "ver" : "0.001.1"
       },
       {
          "auth" : "NHORNE",
@@ -1066,14 +1066,14 @@
          "date" : "2026-11-30",
          "dist" : "Data-Random-String-Matches",
          "insecure_repo" : false,
-         "name" : "Data-Random-String-Matches-0.05",
+         "name" : "Data-Random-String-Matches-0.06",
          "repo" : "https://github.com/nigelhorne/Data-Random-String-Matches",
          "repo_def_branch" : "master",
          "repo_name" : "Data-Random-String-Matches",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.05"
+         "ver" : "0.06"
       },
       {
          "auth" : "NHORNE",
