@@ -122,6 +122,7 @@
       "Rex" : "master"
    },
    "Troglodyne-Internet-Widgets" : {
+      "App-BatchRelease" : "master",
       "Audit-Log-perl" : "master",
       "Dist-Conformance" : "main",
       "Dist-Zilla-App-Command-podchecker" : "master",
