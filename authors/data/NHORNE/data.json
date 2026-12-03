@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-02T02:05:47Z",
+   "gathered_at" : "2026-12-03T07:00:46Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -860,17 +860,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-17",
+         "date" : "2026-12-02",
          "dist" : "Config-Abstraction",
          "insecure_repo" : false,
-         "name" : "Config-Abstraction-0.43",
+         "name" : "Config-Abstraction-0.44",
          "repo" : "https://github.com/nigelhorne/Config-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Config-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.43"
+         "ver" : "0.44"
       },
       {
          "auth" : "NHORNE",
@@ -3014,17 +3014,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-19",
+         "date" : "2026-12-02",
          "dist" : "Object-Configure",
          "insecure_repo" : false,
-         "name" : "Object-Configure-0.26",
+         "name" : "Object-Configure-0.27",
          "repo" : "https://github.com/nigelhorne/Object-Configure",
          "repo_def_branch" : "master",
          "repo_name" : "Object-Configure",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : 0.26
+         "ver" : "0.27"
       },
       {
          "auth" : "NHORNE",

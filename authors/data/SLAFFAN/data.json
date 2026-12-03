@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-02T02:05:52Z",
+   "gathered_at" : "2026-12-03T07:00:59Z",
    "modules" : [
       {
          "auth" : "SLAFFAN",
@@ -282,17 +282,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-18",
+         "date" : "2026-12-02",
          "dist" : "Alien-sqlite",
          "insecure_repo" : false,
-         "name" : "Alien-sqlite-1.09",
+         "name" : "Alien-sqlite-1.10",
          "repo" : "https://github.com/shawnlaffan/perl-alien-sqlite",
          "repo_def_branch" : "master",
          "repo_name" : "perl-alien-sqlite",
          "repo_owner" : "shawnlaffan",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.09"
+         "ver" : "1.10"
       },
       {
          "auth" : "SLAFFAN",
