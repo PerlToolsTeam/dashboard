@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-03T07:00:46Z",
+   "gathered_at" : "2026-12-04T07:51:02Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -860,17 +860,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-02",
+         "date" : "2026-12-04",
          "dist" : "Config-Abstraction",
          "insecure_repo" : false,
-         "name" : "Config-Abstraction-0.44",
+         "name" : "Config-Abstraction-0.45",
          "repo" : "https://github.com/nigelhorne/Config-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Config-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.44"
+         "ver" : "0.45"
       },
       {
          "auth" : "NHORNE",
@@ -2785,17 +2785,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-10-22",
+         "date" : "2026-12-03",
          "dist" : "Log-Abstraction",
          "insecure_repo" : false,
-         "name" : "Log-Abstraction-0.41",
+         "name" : "Log-Abstraction-0.42",
          "repo" : "https://github.com/nigelhorne/Log-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Log-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.41"
+         "ver" : "0.42"
       },
       {
          "auth" : "NHORNE",

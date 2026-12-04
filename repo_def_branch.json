@@ -140,6 +140,7 @@
       "perl-critic-policy-prohibitmisplacedmethods" : "master",
       "perl-critic-policy-prohibitregexinstrings" : "master",
       "perl-critic-policy-prohibitunuseddefinitions" : "master",
+      "perl-critic-policy-requirecheckedioopen" : "master",
       "perl-json-validator-schema-troglodyne" : "master",
       "perl-powerdns-api-acl" : "master",
       "perl-solusvm-client" : "master",
