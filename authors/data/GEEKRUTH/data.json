@@ -29,7 +29,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-05T07:33:25Z",
+   "gathered_at" : "2026-12-05T20:22:02Z",
    "modules" : [
       {
          "auth" : "GEEKRUTH",
@@ -399,11 +399,11 @@
          "date" : "2026-12-05",
          "dist" : "Dist-Zilla-PluginBundle-GEEKRUTH",
          "insecure_repo" : false,
-         "name" : "Dist-Zilla-PluginBundle-GEEKRUTH-5.0100",
+         "name" : "Dist-Zilla-PluginBundle-GEEKRUTH-6.0000",
          "repo" : "https://codeberg.org/GeekRuthie/Dist-Zilla-PluginBundle-GEEKRUTH",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "5.0100"
+         "ver" : "6.0000"
       },
       {
          "auth" : "GEEKRUTH",

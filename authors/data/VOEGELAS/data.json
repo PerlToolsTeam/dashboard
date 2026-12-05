@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-05T07:33:52Z",
+   "gathered_at" : "2026-12-05T20:22:20Z",
    "modules" : [
       {
          "auth" : "VOEGELAS",
@@ -198,17 +198,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-30",
+         "date" : "2026-12-05",
          "dist" : "Mail-Exim-ACL-Attachments",
          "insecure_repo" : false,
-         "name" : "Mail-Exim-ACL-Attachments-1.007",
+         "name" : "Mail-Exim-ACL-Attachments-1.008",
          "repo" : "https://github.com/voegelas/Mail-Exim-ACL-Attachments",
          "repo_def_branch" : "main",
          "repo_name" : "Mail-Exim-ACL-Attachments",
          "repo_owner" : "voegelas",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.007"
+         "ver" : "1.008"
       },
       {
          "auth" : "VOEGELAS",

@@ -33,7 +33,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-05T07:33:48Z",
+   "gathered_at" : "2026-12-05T20:22:16Z",
    "modules" : [
       {
          "auth" : "TEODESIAN",
@@ -472,7 +472,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/teodesian/perl-critic-policy-prohibitindirectbooleangrep/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitindirectbooleangrep/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -487,17 +487,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-10-08",
+         "date" : "2026-12-05",
          "dist" : "Perl-Critic-Policy-BuiltinFunctions-ProhibitIndirectBooleanGrep",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-BuiltinFunctions-ProhibitIndirectBooleanGrep-0.001",
-         "repo" : "https://github.com/teodesian/perl-critic-policy-prohibitindirectbooleangrep",
-         "repo_def_branch" : "",
+         "name" : "Perl-Critic-Policy-BuiltinFunctions-ProhibitIndirectBooleanGrep-0.002",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitindirectbooleangrep",
+         "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-prohibitindirectbooleangrep",
-         "repo_owner" : "teodesian",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.001"
+         "ver" : "0.002"
       },
       {
          "auth" : "TEODESIAN",
@@ -559,7 +559,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/teodesian/perl-critic-policy-requirecheckedindirectresults/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-requirecheckedindirectresults/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -574,17 +574,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-10-09",
+         "date" : "2026-12-05",
          "dist" : "Perl-Critic-Policy-ErrorHandling-RequireCheckedIndirectResults",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-ErrorHandling-RequireCheckedIndirectResults-0.001",
-         "repo" : "https://github.com/teodesian/perl-critic-policy-requirecheckedindirectresults",
-         "repo_def_branch" : "",
+         "name" : "Perl-Critic-Policy-ErrorHandling-RequireCheckedIndirectResults-0.002",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-requirecheckedindirectresults",
+         "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-requirecheckedindirectresults",
-         "repo_owner" : "teodesian",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.001"
+         "ver" : "0.002"
       },
       {
          "auth" : "TEODESIAN",
@@ -611,6 +611,35 @@
          "repo_def_branch" : "",
          "repo_name" : "perl-critic-policy-prohibitrepeatedprints",
          "repo_owner" : "teodesian",
+         "repo_type" : "Git",
+         "uses_rt" : false,
+         "ver" : "0.001"
+      },
+      {
+         "auth" : "TEODESIAN",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-requirebriefioopen/issues",
+         "ci" : {
+            "cirrus_task_names" : [],
+            "gh_workflow_files" : [],
+            "gh_workflow_names" : [
+               "CI"
+            ],
+            "use_appveyor" : 0,
+            "use_cirrus" : 0,
+            "use_codecov" : 0,
+            "use_coveralls" : 1,
+            "use_gh_actions" : 0,
+            "use_travis" : 1,
+            "use_travis_com" : 0
+         },
+         "date" : "2026-12-05",
+         "dist" : "Perl-Critic-Policy-InputOutput-RequireBriefIOOpen",
+         "insecure_repo" : false,
+         "name" : "Perl-Critic-Policy-InputOutput-RequireBriefIOOpen-0.001",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-requirebriefioopen",
+         "repo_def_branch" : "master",
+         "repo_name" : "perl-critic-policy-requirebriefioopen",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
          "ver" : "0.001"
@@ -1023,7 +1052,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/teodesian/perl-critic-policy-prohibitdefinedbeforelength/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitdefinedbeforelength/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -1038,17 +1067,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-09-18",
+         "date" : "2026-12-05",
          "dist" : "Perl-Critic-Policy-ValuesAndExpressions-ProhibitDefinedBeforeLength",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-ValuesAndExpressions-ProhibitDefinedBeforeLength-0.002",
-         "repo" : "https://github.com/teodesian/perl-critic-policy-prohibitdefinedbeforelength",
-         "repo_def_branch" : "",
+         "name" : "Perl-Critic-Policy-ValuesAndExpressions-ProhibitDefinedBeforeLength-0.003",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitdefinedbeforelength",
+         "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-prohibitdefinedbeforelength",
-         "repo_owner" : "teodesian",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.002"
+         "ver" : "0.003"
       },
       {
          "auth" : "TEODESIAN",
@@ -1299,17 +1328,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-02",
+         "date" : "2026-12-05",
          "dist" : "Pod-Coverage-More",
          "insecure_repo" : false,
-         "name" : "Pod-Coverage-More-0.007",
+         "name" : "Pod-Coverage-More-0.008",
          "repo" : "https://github.com/teodesian/Pod-Coverage-More",
          "repo_def_branch" : "master",
          "repo_name" : "Pod-Coverage-More",
          "repo_owner" : "teodesian",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.007"
+         "ver" : "0.008"
       },
       {
          "auth" : "TEODESIAN",
