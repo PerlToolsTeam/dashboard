@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-08T01:52:31Z",
+   "gathered_at" : "2026-12-08T18:08:14Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -227,17 +227,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-23",
+         "date" : "2026-12-08",
          "dist" : "App-Test-Generator",
          "insecure_repo" : false,
-         "name" : "App-Test-Generator-0.52",
+         "name" : "App-Test-Generator-0.53",
          "repo" : "https://github.com/nigelhorne/App-Test-Generator",
          "repo_def_branch" : "master",
          "repo_name" : "App-Test-Generator",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.52"
+         "ver" : "0.53"
       },
       {
          "auth" : "NHORNE",
@@ -1121,17 +1121,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-16",
+         "date" : "2026-12-08",
          "dist" : "Database-Abstraction",
          "insecure_repo" : false,
-         "name" : "Database-Abstraction-0.57",
+         "name" : "Database-Abstraction-0.58",
          "repo" : "https://github.com/nigelhorne/Database-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Database-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.57"
+         "ver" : "0.58"
       },
       {
          "auth" : "NHORNE",
@@ -1150,17 +1150,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-01",
+         "date" : "2026-12-08",
          "dist" : "Database-BI",
          "insecure_repo" : false,
-         "name" : "Database-BI-0.025.0",
+         "name" : "Database-BI-0.025.1",
          "repo" : "https://github.com/nigelhorne/Database-BI",
          "repo_def_branch" : "master",
          "repo_name" : "Database-BI",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.025.0"
+         "ver" : "0.025.1"
       },
       {
          "auth" : "NHORNE",
