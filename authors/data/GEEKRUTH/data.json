@@ -29,7 +29,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-07T07:55:34Z",
+   "gathered_at" : "2026-12-08T01:52:29Z",
    "modules" : [
       {
          "auth" : "GEEKRUTH",
@@ -54,6 +54,30 @@
          "repo_type" : "Git",
          "uses_rt" : false,
          "ver" : "0.04001"
+      },
+      {
+         "auth" : "GEEKRUTH",
+         "bugtracker" : "https://codeberg.org/GeekRuthie/Code-Tidyall-Plugin-YAMLFrontMatter/issues",
+         "ci" : {
+            "cirrus_task_names" : [],
+            "gh_workflow_files" : [],
+            "gh_workflow_names" : [],
+            "use_appveyor" : 0,
+            "use_cirrus" : 0,
+            "use_codecov" : 0,
+            "use_coveralls" : 0,
+            "use_gh_actions" : 0,
+            "use_travis" : 0,
+            "use_travis_com" : 0
+         },
+         "date" : "2026-12-07",
+         "dist" : "Code-TidyAll-Plugin-YAMLFrontMatter",
+         "insecure_repo" : false,
+         "name" : "Code-TidyAll-Plugin-YAMLFrontMatter-1.0100",
+         "repo" : "https://codeberg.org/GeekRuthie/Code-Tidyall-Plugin-YAMLFrontMatter",
+         "repo_type" : "Git",
+         "uses_rt" : false,
+         "ver" : "1.0100"
       },
       {
          "auth" : "GEEKRUTH",
