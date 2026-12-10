@@ -44,7 +44,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-09T11:07:27Z",
+   "gathered_at" : "2026-12-10T02:54:35Z",
    "modules" : [
       {
          "auth" : "ATOOMIC",
@@ -136,17 +136,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-02-10",
+         "date" : "2026-12-10",
          "dist" : "Char-Replace",
          "insecure_repo" : false,
-         "name" : "Char-Replace-0.007",
+         "name" : "Char-Replace-0.008",
          "repo" : "https://github.com/atoomic/Char-Replace",
          "repo_def_branch" : "main",
          "repo_name" : "Char-Replace",
          "repo_owner" : "atoomic",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.007"
+         "ver" : "0.008"
       },
       {
          "auth" : "ATOOMIC",

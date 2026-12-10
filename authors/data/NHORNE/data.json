@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-09T11:07:36Z",
+   "gathered_at" : "2026-12-10T02:54:47Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -96,7 +96,7 @@
       },
       {
          "auth" : "NHORNE",
-         "bugtracker" : "https://github.com/nigelhorne/App-FileSync/issues",
+         "bugtracker" : "https://rt.cpan.org/Public/Dist/Display.html?Name=App-FileSync",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -111,17 +111,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-30",
+         "date" : "2026-12-10",
          "dist" : "App-FileSync",
          "insecure_repo" : false,
-         "name" : "App-FileSync-0.003.1",
+         "name" : "App-FileSync-0.004.1",
          "repo" : "https://github.com/nigelhorne/App-FileSync",
          "repo_def_branch" : "master",
          "repo_name" : "App-FileSync",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
-         "uses_rt" : false,
-         "ver" : "0.003.1"
+         "uses_rt" : true,
+         "ver" : "0.004.1"
       },
       {
          "auth" : "NHORNE",
@@ -227,17 +227,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-08",
+         "date" : "2026-12-09",
          "dist" : "App-Test-Generator",
          "insecure_repo" : false,
-         "name" : "App-Test-Generator-0.53",
+         "name" : "App-Test-Generator-0.54",
          "repo" : "https://github.com/nigelhorne/App-Test-Generator",
          "repo_def_branch" : "master",
          "repo_name" : "App-Test-Generator",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.53"
+         "ver" : "0.54"
       },
       {
          "auth" : "NHORNE",

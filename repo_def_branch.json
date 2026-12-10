@@ -66,6 +66,9 @@
       "Devel-PPPort" : "master",
       "digest" : "main"
    },
+   "GeekRuthie" : {
+      "Dist-Zilla-PluginBundle-PerlFoundry" : "main"
+   },
    "Getty" : {
       "p5-cpan-repository" : "master"
    },
