@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-10T02:54:47Z",
+   "gathered_at" : "2026-12-10T22:28:05Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -2329,12 +2329,12 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-05",
+         "date" : "2026-12-10",
          "dist" : "HTML-D3",
-         "name" : "HTML-D3-0.30",
+         "name" : "HTML-D3-0.32",
          "repo" : null,
          "uses_rt" : false,
-         "ver" : "0.30"
+         "ver" : "0.32"
       },
       {
          "auth" : "NHORNE",
