@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-10T22:28:05Z",
+   "gathered_at" : "2026-12-11T14:56:24Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -2329,12 +2329,12 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-10",
+         "date" : "2026-12-11",
          "dist" : "HTML-D3",
-         "name" : "HTML-D3-0.32",
+         "name" : "HTML-D3-0.34",
          "repo" : null,
          "uses_rt" : false,
-         "ver" : "0.32"
+         "ver" : "0.34"
       },
       {
          "auth" : "NHORNE",
@@ -2382,17 +2382,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-10",
+         "date" : "2026-12-10",
          "dist" : "HTML-OSM",
          "insecure_repo" : false,
-         "name" : "HTML-OSM-0.19",
+         "name" : "HTML-OSM-0.20",
          "repo" : "https://github.com/nigelhorne/HTML-OSM",
          "repo_def_branch" : "master",
          "repo_name" : "HTML-OSM",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.19"
+         "ver" : "0.20"
       },
       {
          "auth" : "NHORNE",
