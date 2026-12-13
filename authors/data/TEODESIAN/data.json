@@ -33,7 +33,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-12T09:27:33Z",
+   "gathered_at" : "2026-12-13T04:18:41Z",
    "modules" : [
       {
          "auth" : "TEODESIAN",
@@ -1299,17 +1299,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-10-22",
+         "date" : "2026-12-12",
          "dist" : "Playwright",
          "insecure_repo" : false,
-         "name" : "Playwright-1.641",
+         "name" : "Playwright-1.660",
          "repo" : "https://github.com/teodesian/playwright-perl",
          "repo_def_branch" : "main",
          "repo_name" : "playwright-perl",
          "repo_owner" : "teodesian",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.641"
+         "ver" : "1.660"
       },
       {
          "auth" : "TEODESIAN",
