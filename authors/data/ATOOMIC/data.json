@@ -44,7 +44,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-13T21:21:23Z",
+   "gathered_at" : "2026-12-14T13:54:42Z",
    "modules" : [
       {
          "auth" : "ATOOMIC",
@@ -908,17 +908,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-13",
+         "date" : "2026-12-14",
          "dist" : "TimeDate",
          "insecure_repo" : false,
-         "name" : "TimeDate-2.37",
+         "name" : "TimeDate-2.38",
          "repo" : "https://github.com/cpan-authors/TimeDate",
          "repo_def_branch" : "main",
          "repo_name" : "TimeDate",
          "repo_owner" : "cpan-authors",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "2.37"
+         "ver" : "2.38"
       },
       {
          "auth" : "ATOOMIC",
@@ -947,7 +947,7 @@
          "insecure_repo" : false,
          "name" : "XS-Logger-0.006",
          "repo" : "https://github.com/atoomic/XS-Logger",
-         "repo_def_branch" : "master",
+         "repo_def_branch" : "main",
          "repo_name" : "XS-Logger",
          "repo_owner" : "atoomic",
          "repo_type" : "Git",
