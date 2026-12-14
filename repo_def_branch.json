@@ -181,7 +181,7 @@
       "Simple-Accessor" : "main",
       "Slack-WebHook" : "master",
       "Test-Mojo-Role-Debug-JSON" : "master",
-      "XS-Logger" : "master",
+      "XS-Logger" : "main",
       "XString" : "master",
       "perl-TimeDate" : "main"
    },
