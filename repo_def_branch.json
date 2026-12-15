@@ -297,6 +297,7 @@
    },
    "cpan-authors" : {
       "Business-UPS" : "main",
+      "Clone" : "master",
       "Crypt-OpenSSL-RSA" : "main",
       "Crypt-RIPEMD160" : "main",
       "IO-Stty" : "main",

@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-14T13:54:56Z",
+   "gathered_at" : "2026-12-15T13:51:45Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -3043,17 +3043,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-08-19",
+         "date" : "2026-12-14",
          "dist" : "Params-Get",
          "insecure_repo" : false,
-         "name" : "Params-Get-0.17",
+         "name" : "Params-Get-0.18",
          "repo" : "https://github.com/nigelhorne/Params-Get",
          "repo_def_branch" : "master",
          "repo_name" : "Params-Get",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.17"
+         "ver" : "0.18"
       },
       {
          "auth" : "NHORNE",
@@ -3072,17 +3072,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-16",
+         "date" : "2026-12-15",
          "dist" : "Params-Validate-Strict",
          "insecure_repo" : false,
-         "name" : "Params-Validate-Strict-0.43",
+         "name" : "Params-Validate-Strict-0.44",
          "repo" : "https://github.com/nigelhorne/Params-Validate-Strict",
          "repo_def_branch" : "master",
          "repo_name" : "Params-Validate-Strict",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.43"
+         "ver" : "0.44"
       },
       {
          "auth" : "NHORNE",
@@ -3246,17 +3246,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-08-04",
+         "date" : "2026-12-14",
          "dist" : "Return-Set",
          "insecure_repo" : false,
-         "name" : "Return-Set-0.05",
+         "name" : "Return-Set-0.06",
          "repo" : "https://github.com/nigelhorne/Return-Set",
          "repo_def_branch" : "master",
          "repo_name" : "Return-Set",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.05"
+         "ver" : "0.06"
       },
       {
          "auth" : "NHORNE",
@@ -3591,17 +3591,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-09-28",
+         "date" : "2026-12-15",
          "dist" : "Test-Mockingbird",
          "insecure_repo" : false,
-         "name" : "Test-Mockingbird-0.14",
+         "name" : "Test-Mockingbird-0.15",
          "repo" : "https://github.com/nigelhorne/Test-Mockingbird",
          "repo_def_branch" : "master",
          "repo_name" : "Test-Mockingbird",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.14"
+         "ver" : "0.15"
       },
       {
          "auth" : "NHORNE",
@@ -3675,17 +3675,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-24",
+         "date" : "2026-12-15",
          "dist" : "Test-Permissions",
          "insecure_repo" : false,
-         "name" : "Test-Permissions-0.001.3",
+         "name" : "Test-Permissions-0.001.4",
          "repo" : "https://github.com/nigelhorne/Test-Permissions",
          "repo_def_branch" : "master",
          "repo_name" : "Test-Permissions",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "v0.001.3"
+         "ver" : "v0.001.4"
       },
       {
          "auth" : "NHORNE",
@@ -3733,17 +3733,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-04-15",
+         "date" : "2026-12-14",
          "dist" : "Test-Which",
          "insecure_repo" : false,
-         "name" : "Test-Which-0.07",
+         "name" : "Test-Which-0.08",
          "repo" : "https://github.com/nigelhorne/Test-Which",
          "repo_def_branch" : "master",
          "repo_name" : "Test-Which",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.07"
+         "ver" : "0.08"
       },
       {
          "auth" : "NHORNE",

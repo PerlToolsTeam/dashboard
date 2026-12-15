@@ -44,7 +44,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-14T13:54:42Z",
+   "gathered_at" : "2026-12-15T13:51:38Z",
    "modules" : [
       {
          "auth" : "ATOOMIC",
@@ -184,7 +184,7 @@
       },
       {
          "auth" : "ATOOMIC",
-         "bugtracker" : "https://github.com/garu/Clone/issues",
+         "bugtracker" : "https://github.com/cpan-authors/Clone/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -204,17 +204,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-10-02",
+         "date" : "2026-12-15",
          "dist" : "Clone",
          "insecure_repo" : false,
-         "name" : "Clone-0.51",
-         "repo" : "https://github.com/garu/Clone",
+         "name" : "Clone-0.52",
+         "repo" : "https://github.com/cpan-authors/Clone",
          "repo_def_branch" : "master",
          "repo_name" : "Clone",
-         "repo_owner" : "garu",
+         "repo_owner" : "cpan-authors",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.51"
+         "ver" : "0.52"
       },
       {
          "auth" : "ATOOMIC",
