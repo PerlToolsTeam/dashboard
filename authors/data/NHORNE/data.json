@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-15T13:51:45Z",
+   "gathered_at" : "2026-12-16T08:29:05Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -140,17 +140,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-20",
+         "date" : "2026-12-16",
          "dist" : "App-GHGen",
          "insecure_repo" : false,
-         "name" : "App-GHGen-0.13",
+         "name" : "App-GHGen-0.14",
          "repo" : "https://github.com/nigelhorne/App-GHGen",
          "repo_def_branch" : "master",
          "repo_name" : "App-GHGen",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.13"
+         "ver" : "0.14"
       },
       {
          "auth" : "NHORNE",
@@ -314,17 +314,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-18",
+         "date" : "2026-12-15",
          "dist" : "App-makefilepl2cpanfile",
          "insecure_repo" : false,
-         "name" : "App-makefilepl2cpanfile-0.07",
+         "name" : "App-makefilepl2cpanfile-0.08",
          "repo" : "https://github.com/nigelhorne/App-makefilepl2cpanfile",
          "repo_def_branch" : "master",
          "repo_name" : "App-makefilepl2cpanfile",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.07"
+         "ver" : "0.08"
       },
       {
          "auth" : "NHORNE",
@@ -860,17 +860,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-04",
+         "date" : "2026-12-15",
          "dist" : "Config-Abstraction",
          "insecure_repo" : false,
-         "name" : "Config-Abstraction-0.45",
+         "name" : "Config-Abstraction-0.46",
          "repo" : "https://github.com/nigelhorne/Config-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Config-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.45"
+         "ver" : "0.46"
       },
       {
          "auth" : "NHORNE",
@@ -2785,17 +2785,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-03",
+         "date" : "2026-12-15",
          "dist" : "Log-Abstraction",
          "insecure_repo" : false,
-         "name" : "Log-Abstraction-0.42",
+         "name" : "Log-Abstraction-0.43",
          "repo" : "https://github.com/nigelhorne/Log-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Log-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.42"
+         "ver" : "0.43"
       },
       {
          "auth" : "NHORNE",
@@ -3014,17 +3014,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-02",
+         "date" : "2026-12-15",
          "dist" : "Object-Configure",
          "insecure_repo" : false,
-         "name" : "Object-Configure-0.27",
+         "name" : "Object-Configure-0.28",
          "repo" : "https://github.com/nigelhorne/Object-Configure",
          "repo_def_branch" : "master",
          "repo_name" : "Object-Configure",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.27"
+         "ver" : "0.28"
       },
       {
          "auth" : "NHORNE",

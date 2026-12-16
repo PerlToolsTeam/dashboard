@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-15T13:51:40Z",
+   "gathered_at" : "2026-12-16T08:28:59Z",
    "modules" : [
       {
          "auth" : "DAVECROSS",
@@ -952,17 +952,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-08-24",
+         "date" : "2026-12-15",
          "dist" : "Perlanet",
          "insecure_repo" : false,
-         "name" : "Perlanet-v3.3.5",
+         "name" : "Perlanet-v3.4.0",
          "repo" : "https://github.com/davorg-cpan/perlanet",
          "repo_def_branch" : "master",
          "repo_name" : "perlanet",
          "repo_owner" : "davorg-cpan",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "v3.3.5"
+         "ver" : "v3.4.0"
       },
       {
          "auth" : "DAVECROSS",
