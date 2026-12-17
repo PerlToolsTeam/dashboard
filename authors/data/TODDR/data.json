@@ -44,7 +44,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-16T08:29:26Z",
+   "gathered_at" : "2026-12-17T05:42:22Z",
    "modules" : [
       {
          "auth" : "TODDR",
@@ -781,40 +781,6 @@
          "repo_type" : "Git",
          "uses_rt" : false,
          "ver" : "3.101"
-      },
-      {
-         "auth" : "TODDR",
-         "bugtracker" : "https://github.com/abw/Template2/issues",
-         "ci" : {
-            "cirrus_task_names" : [],
-            "gh_workflow_files" : [],
-            "gh_workflow_names" : [
-               "ubuntu",
-               "macos",
-               "windows",
-               "testsuite",
-               "bsd",
-               "windows_installation"
-            ],
-            "use_appveyor" : 0,
-            "use_cirrus" : 0,
-            "use_codecov" : 0,
-            "use_coveralls" : 0,
-            "use_gh_actions" : 1,
-            "use_travis" : 0,
-            "use_travis_com" : 0
-         },
-         "date" : "2026-05-25",
-         "dist" : "Template-Toolkit",
-         "insecure_repo" : false,
-         "name" : "Template-Toolkit-3.106",
-         "repo" : "https://github.com/abw/Template2",
-         "repo_def_branch" : "main",
-         "repo_name" : "Template2",
-         "repo_owner" : "abw",
-         "repo_type" : "Git",
-         "uses_rt" : false,
-         "ver" : "3.106"
       },
       {
          "auth" : "TODDR",

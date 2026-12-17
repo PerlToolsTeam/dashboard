@@ -1138,6 +1138,7 @@
       "Plack-Middleware-NoDeflate" : "master",
       "Plack-Test-Agent" : "master",
       "String-InterpolatedVariables" : "master",
+      "acme-malwaretest" : "main",
       "acme-odometer" : "master",
       "archive-any" : "master",
       "authen-oath" : "main",

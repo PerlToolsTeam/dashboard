@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-16T08:28:59Z",
+   "gathered_at" : "2026-12-17T05:41:49Z",
    "modules" : [
       {
          "auth" : "DAVECROSS",
@@ -198,17 +198,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2025-11-15",
+         "date" : "2026-12-16",
          "dist" : "App-FeedDeduplicator",
          "insecure_repo" : false,
-         "name" : "App-FeedDeduplicator-0.4.1",
+         "name" : "App-FeedDeduplicator-0.5.0",
          "repo" : "https://github.com/davorg-cpan/app-feeddeduplicator",
          "repo_def_branch" : "main",
          "repo_name" : "app-feeddeduplicator",
          "repo_owner" : "davorg-cpan",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "v0.4.1"
+         "ver" : "v0.5.0"
       },
       {
          "auth" : "DAVECROSS",

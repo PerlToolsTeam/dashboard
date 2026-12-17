@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-16T08:29:05Z",
+   "gathered_at" : "2026-12-17T05:41:58Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -1348,17 +1348,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-07-20",
+         "date" : "2026-12-16",
          "dist" : "Email-Abuse-Investigator",
          "insecure_repo" : false,
-         "name" : "Email-Abuse-Investigator-0.14",
+         "name" : "Email-Abuse-Investigator-0.15",
          "repo" : "https://github.com/nigelhorne/Email-Abuse-Investigator",
          "repo_def_branch" : "master",
          "repo_name" : "Email-Abuse-Investigator",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.14"
+         "ver" : "0.15"
       },
       {
          "auth" : "NHORNE",
@@ -2927,17 +2927,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-12",
+         "date" : "2026-12-16",
          "dist" : "Mail-Send-DKIM",
          "insecure_repo" : false,
-         "name" : "Mail-Send-DKIM-0.005.1",
+         "name" : "Mail-Send-DKIM-0.005.2",
          "repo" : "https://github.com/nigelhorne/Mail-Send-DKIM",
          "repo_def_branch" : "master",
          "repo_name" : "Mail-Send-DKIM",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.005.1"
+         "ver" : "0.005.2"
       },
       {
          "auth" : "NHORNE",
