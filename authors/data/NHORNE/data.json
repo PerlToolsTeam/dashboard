@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-17T12:53:10Z",
+   "gathered_at" : "2026-12-17T21:59:20Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -1150,17 +1150,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-14",
+         "date" : "2026-12-17",
          "dist" : "Database-BI",
          "insecure_repo" : false,
-         "name" : "Database-BI-0.026.1",
+         "name" : "Database-BI-0.027.0",
          "repo" : "https://github.com/nigelhorne/Database-BI",
          "repo_def_branch" : "master",
          "repo_name" : "Database-BI",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.026.1"
+         "ver" : "0.027.0"
       },
       {
          "auth" : "NHORNE",
