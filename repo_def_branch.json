@@ -137,6 +137,7 @@
       "Pivot-ArrayOfHashes" : "master",
       "Trog-SQLite" : "master",
       "URI-Shorten" : "master",
+      "perl-Net-Openssh-More" : "master",
       "perl-critic-distribution" : "master",
       "perl-critic-policy-preferredbinaries" : "master",
       "perl-critic-policy-preventuselessmetacharacterescapes" : "master",

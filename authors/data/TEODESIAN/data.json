@@ -33,7 +33,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-18T12:32:43Z",
+   "gathered_at" : "2026-12-18T21:53:40Z",
    "modules" : [
       {
          "auth" : "TEODESIAN",
@@ -356,7 +356,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/troglodyne-internet-widgets/perl-Net-Openssh-More/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-Net-Openssh-More/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -371,17 +371,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-20",
+         "date" : "2026-12-18",
          "dist" : "Net-OpenSSH-More",
          "insecure_repo" : false,
-         "name" : "Net-OpenSSH-More-1.07",
-         "repo" : "https://github.com/troglodyne-internet-widgets/perl-Net-Openssh-More",
+         "name" : "Net-OpenSSH-More-1.08",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-Net-Openssh-More",
          "repo_def_branch" : "master",
          "repo_name" : "perl-Net-Openssh-More",
-         "repo_owner" : "troglodyne-internet-widgets",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.07"
+         "ver" : "1.08"
       },
       {
          "auth" : "TEODESIAN",
