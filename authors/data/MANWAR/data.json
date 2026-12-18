@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-18T05:08:29Z",
+   "gathered_at" : "2026-12-18T12:32:29Z",
    "modules" : [
       {
          "auth" : "MANWAR",
@@ -2426,17 +2426,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-12",
+         "date" : "2026-12-18",
          "dist" : "Map-Tube",
          "insecure_repo" : false,
-         "name" : "Map-Tube-v5.2.0",
+         "name" : "Map-Tube-v5.2.1",
          "repo" : "https://github.com/manwar/Map-Tube",
          "repo_def_branch" : "master",
          "repo_name" : "Map-Tube",
          "repo_owner" : "manwar",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "v5.2.0"
+         "ver" : "v5.2.1"
       },
       {
          "auth" : "MANWAR",
