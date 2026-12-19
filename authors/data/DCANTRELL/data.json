@@ -42,7 +42,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-19T11:54:57Z",
+   "gathered_at" : "2026-12-19T16:57:24Z",
    "modules" : [
       {
          "auth" : "DCANTRELL",
@@ -850,17 +850,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2024-11-30",
+         "date" : "2026-12-19",
          "dist" : "Games-Dice-Advanced",
          "insecure_repo" : false,
-         "name" : "Games-Dice-Advanced-1.2",
+         "name" : "Games-Dice-Advanced-1.3",
          "repo" : "https://github.com/DrHyde/perl-modules-Games-Dice-Advanced",
          "repo_def_branch" : "master",
          "repo_name" : "perl-modules-Games-Dice-Advanced",
          "repo_owner" : "DrHyde",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.2"
+         "ver" : "1.3"
       },
       {
          "auth" : "DCANTRELL",

@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-19T11:55:03Z",
+   "gathered_at" : "2026-12-19T16:57:33Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -1179,17 +1179,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-20",
+         "date" : "2026-12-19",
          "dist" : "Database-Join",
          "insecure_repo" : false,
-         "name" : "Database-Join-0.011.4",
+         "name" : "Database-Join-0.012.0",
          "repo" : "https://github.com/nigelhorne/Database-Join",
          "repo_def_branch" : "master",
          "repo_name" : "Database-Join",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.011.4"
+         "ver" : "0.012.0"
       },
       {
          "auth" : "NHORNE",
