@@ -44,7 +44,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-19T04:59:21Z",
+   "gathered_at" : "2026-12-19T11:54:53Z",
    "modules" : [
       {
          "auth" : "ATOOMIC",
@@ -942,17 +942,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-14",
+         "date" : "2026-12-19",
          "dist" : "TimeDate",
          "insecure_repo" : false,
-         "name" : "TimeDate-2.38",
+         "name" : "TimeDate-2.39",
          "repo" : "https://github.com/cpan-authors/TimeDate",
          "repo_def_branch" : "main",
          "repo_name" : "TimeDate",
          "repo_owner" : "cpan-authors",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "2.38"
+         "ver" : "2.39"
       },
       {
          "auth" : "ATOOMIC",
