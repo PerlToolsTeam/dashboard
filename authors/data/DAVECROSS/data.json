@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-23T05:51:47Z",
+   "gathered_at" : "2026-12-23T13:36:38Z",
    "modules" : [
       {
          "auth" : "DAVECROSS",
@@ -285,17 +285,17 @@
             "use_travis" : 0,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-27",
+         "date" : "2026-12-23",
          "dist" : "App-LinkSite",
          "insecure_repo" : false,
-         "name" : "App-LinkSite-0.2.0",
+         "name" : "App-LinkSite-0.3.0",
          "repo" : "https://github.com/davorg-cpan/app-linksite",
          "repo_def_branch" : "main",
          "repo_name" : "app-linksite",
          "repo_owner" : "davorg-cpan",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "v0.2.0"
+         "ver" : "v0.3.0"
       },
       {
          "auth" : "DAVECROSS",
