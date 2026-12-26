@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-25T22:47:03Z",
+   "gathered_at" : "2026-12-26T05:43:03Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -2785,17 +2785,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-15",
+         "date" : "2026-12-26",
          "dist" : "Log-Abstraction",
          "insecure_repo" : false,
-         "name" : "Log-Abstraction-0.43",
+         "name" : "Log-Abstraction-0.44",
          "repo" : "https://github.com/nigelhorne/Log-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Log-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.43"
+         "ver" : "0.44"
       },
       {
          "auth" : "NHORNE",
