@@ -33,7 +33,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-26T12:52:56Z",
+   "gathered_at" : "2026-12-26T21:42:47Z",
    "modules" : [
       {
          "auth" : "TEODESIAN",
@@ -429,17 +429,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-02",
+         "date" : "2026-12-26",
          "dist" : "Perl-Critic-Distribution",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Distribution-0.005",
+         "name" : "Perl-Critic-Distribution-0.006",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-distribution",
          "repo_def_branch" : "master",
          "repo_name" : "perl-critic-distribution",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.005"
+         "ver" : "0.006"
       },
       {
          "auth" : "TEODESIAN",
@@ -994,7 +994,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/teodesian/perl-critic-policy-prohibittailrecursion/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibittailrecursion/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -1009,17 +1009,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-09-27",
+         "date" : "2026-12-26",
          "dist" : "Perl-Critic-Policy-Subroutines-ProhibitTailRecursion",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-Subroutines-ProhibitTailRecursion-0.001",
-         "repo" : "https://github.com/teodesian/perl-critic-policy-prohibittailrecursion",
-         "repo_def_branch" : "",
+         "name" : "Perl-Critic-Policy-Subroutines-ProhibitTailRecursion-0.002",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibittailrecursion",
+         "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-prohibittailrecursion",
-         "repo_owner" : "teodesian",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.001"
+         "ver" : "0.002"
       },
       {
          "auth" : "TEODESIAN",
@@ -1560,17 +1560,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-11",
+         "date" : "2026-12-26",
          "dist" : "Trog-SQLite",
          "insecure_repo" : false,
-         "name" : "Trog-SQLite-0.006",
+         "name" : "Trog-SQLite-0.007",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/Trog-SQLite",
          "repo_def_branch" : "master",
          "repo_name" : "Trog-SQLite",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.006"
+         "ver" : "0.007"
       },
       {
          "auth" : "TEODESIAN",
