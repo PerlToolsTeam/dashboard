@@ -33,7 +33,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-27T13:03:06Z",
+   "gathered_at" : "2026-12-27T22:08:08Z",
    "modules" : [
       {
          "auth" : "TEODESIAN",
@@ -113,14 +113,14 @@
          "date" : "2026-12-27",
          "dist" : "App-fperlcritic",
          "insecure_repo" : false,
-         "name" : "App-fperlcritic-0.002",
+         "name" : "App-fperlcritic-0.003",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/app-fperlcritic",
          "repo_def_branch" : "master",
          "repo_name" : "app-fperlcritic",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.002"
+         "ver" : "0.003"
       },
       {
          "auth" : "TEODESIAN",
@@ -461,14 +461,14 @@
          "date" : "2026-12-27",
          "dist" : "Perl-Critic-Distribution",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Distribution-0.007",
+         "name" : "Perl-Critic-Distribution-0.008",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-distribution",
          "repo_def_branch" : "master",
          "repo_name" : "perl-critic-distribution",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.007"
+         "ver" : "0.008"
       },
       {
          "auth" : "TEODESIAN",
