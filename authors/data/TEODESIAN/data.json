@@ -33,7 +33,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-27T22:08:08Z",
+   "gathered_at" : "2026-12-28T06:07:43Z",
    "modules" : [
       {
          "auth" : "TEODESIAN",
@@ -458,17 +458,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-27",
+         "date" : "2026-12-28",
          "dist" : "Perl-Critic-Distribution",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Distribution-0.008",
+         "name" : "Perl-Critic-Distribution-0.010",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-distribution",
          "repo_def_branch" : "master",
          "repo_name" : "perl-critic-distribution",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.008"
+         "ver" : "0.010"
       },
       {
          "auth" : "TEODESIAN",
@@ -559,7 +559,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/teodesian/perl-critic-policy-prohibitmutatinglistfunctionsstricter/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitmutatinglistfunctionsstricter/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -574,17 +574,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-03",
+         "date" : "2026-12-28",
          "dist" : "Perl-Critic-Policy-ControlStructures-ProhibitMutatingListFunctionsStricter",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-ControlStructures-ProhibitMutatingListFunctionsStricter-0.003",
-         "repo" : "https://github.com/teodesian/perl-critic-policy-prohibitmutatinglistfunctionsstricter",
-         "repo_def_branch" : "",
+         "name" : "Perl-Critic-Policy-ControlStructures-ProhibitMutatingListFunctionsStricter-0.004",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitmutatinglistfunctionsstricter",
+         "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-prohibitmutatinglistfunctionsstricter",
-         "repo_owner" : "teodesian",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.003"
+         "ver" : "0.004"
       },
       {
          "auth" : "TEODESIAN",
@@ -748,17 +748,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-10-22",
+         "date" : "2026-12-28",
          "dist" : "Perl-Critic-Policy-ProhibitMisplacedMethods",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-ProhibitMisplacedMethods-0.001",
+         "name" : "Perl-Critic-Policy-ProhibitMisplacedMethods-0.003",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitmisplacedmethods",
          "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-prohibitmisplacedmethods",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.001"
+         "ver" : "0.003"
       },
       {
          "auth" : "TEODESIAN",
@@ -777,17 +777,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-10-24",
+         "date" : "2026-12-28",
          "dist" : "Perl-Critic-Policy-ProhibitUnusedDefinitions",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-ProhibitUnusedDefinitions-0.007",
+         "name" : "Perl-Critic-Policy-ProhibitUnusedDefinitions-0.008",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitunuseddefinitions",
          "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-prohibitunuseddefinitions",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.007"
+         "ver" : "0.008"
       },
       {
          "auth" : "TEODESIAN",
@@ -1226,7 +1226,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/teodesian/perl-critic-policy-requirenoautovivification/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-requirenoautovivification/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -1241,17 +1241,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-03",
+         "date" : "2026-12-28",
          "dist" : "Perl-Critic-Policy-Variables-RequireNoAutovivification",
          "insecure_repo" : false,
-         "name" : "Perl-Critic-Policy-Variables-RequireNoAutovivification-0.001",
-         "repo" : "https://github.com/teodesian/perl-critic-policy-requirenoautovivification",
-         "repo_def_branch" : "",
+         "name" : "Perl-Critic-Policy-Variables-RequireNoAutovivification-0.002",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-requirenoautovivification",
+         "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-requirenoautovivification",
-         "repo_owner" : "teodesian",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.001"
+         "ver" : "0.002"
       },
       {
          "auth" : "TEODESIAN",
@@ -1835,7 +1835,7 @@
       },
       {
          "auth" : "TEODESIAN",
-         "bugtracker" : "https://github.com/teodesian/perl-critic-policy-prohibitunusedimports/issues",
+         "bugtracker" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitunusedimports/issues",
          "ci" : {
             "cirrus_task_names" : [],
             "gh_workflow_files" : [],
@@ -1850,17 +1850,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-11-21",
+         "date" : "2026-12-28",
          "dist" : "perl-critic-policy-prohibitunusedimports",
          "insecure_repo" : false,
-         "name" : "perl-critic-policy-prohibitunusedimports-1.003",
-         "repo" : "https://github.com/teodesian/perl-critic-policy-prohibitunusedimports",
-         "repo_def_branch" : "",
+         "name" : "perl-critic-policy-prohibitunusedimports-1.004",
+         "repo" : "https://github.com/Troglodyne-Internet-Widgets/perl-critic-policy-prohibitunusedimports",
+         "repo_def_branch" : "master",
          "repo_name" : "perl-critic-policy-prohibitunusedimports",
-         "repo_owner" : "teodesian",
+         "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "1.003"
+         "ver" : "1.004"
       },
       {
          "auth" : "TEODESIAN",
