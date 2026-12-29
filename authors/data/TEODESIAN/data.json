@@ -33,7 +33,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-29T14:55:04Z",
+   "gathered_at" : "2026-12-29T23:29:39Z",
    "modules" : [
       {
          "auth" : "TEODESIAN",
@@ -110,17 +110,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-27",
+         "date" : "2026-12-29",
          "dist" : "App-fperlcritic",
          "insecure_repo" : false,
-         "name" : "App-fperlcritic-0.003",
+         "name" : "App-fperlcritic-0.005",
          "repo" : "https://github.com/Troglodyne-Internet-Widgets/app-fperlcritic",
          "repo_def_branch" : "master",
          "repo_name" : "app-fperlcritic",
          "repo_owner" : "Troglodyne-Internet-Widgets",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "0.003"
+         "ver" : "0.005"
       },
       {
          "auth" : "TEODESIAN",
