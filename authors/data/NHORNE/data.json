@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-28T16:31:13Z",
+   "gathered_at" : "2026-12-29T01:47:43Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -1121,17 +1121,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-19",
+         "date" : "2026-12-28",
          "dist" : "Database-Abstraction",
          "insecure_repo" : false,
-         "name" : "Database-Abstraction-0.59",
+         "name" : "Database-Abstraction-0.60",
          "repo" : "https://github.com/nigelhorne/Database-Abstraction",
          "repo_def_branch" : "master",
          "repo_name" : "Database-Abstraction",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.59"
+         "ver" : "0.60"
       },
       {
          "auth" : "NHORNE",
@@ -1179,17 +1179,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-19",
+         "date" : "2026-12-29",
          "dist" : "Database-Join",
          "insecure_repo" : false,
-         "name" : "Database-Join-0.012.0",
+         "name" : "Database-Join-0.012.1",
          "repo" : "https://github.com/nigelhorne/Database-Join",
          "repo_def_branch" : "master",
          "repo_name" : "Database-Join",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.012.0"
+         "ver" : "0.012.1"
       },
       {
          "auth" : "NHORNE",
