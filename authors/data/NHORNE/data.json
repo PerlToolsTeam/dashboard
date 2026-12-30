@@ -34,7 +34,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2026-12-30T14:09:43Z",
+   "gathered_at" : "2026-12-30T23:31:36Z",
    "modules" : [
       {
          "auth" : "NHORNE",
@@ -140,17 +140,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-12-16",
+         "date" : "2026-12-30",
          "dist" : "App-GHGen",
          "insecure_repo" : false,
-         "name" : "App-GHGen-0.14",
+         "name" : "App-GHGen-0.15",
          "repo" : "https://github.com/nigelhorne/App-GHGen",
          "repo_def_branch" : "master",
          "repo_name" : "App-GHGen",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.14"
+         "ver" : "0.15"
       },
       {
          "auth" : "NHORNE",
@@ -2930,14 +2930,14 @@
          "date" : "2026-12-30",
          "dist" : "Mail-DMARC-Reporter",
          "insecure_repo" : false,
-         "name" : "Mail-DMARC-Reporter-0.001.0",
+         "name" : "Mail-DMARC-Reporter-0.001.1",
          "repo" : "https://github.com/nigelhorne/Mail-DMARC-Reporter",
          "repo_def_branch" : "master",
          "repo_name" : "Mail-DMARC-Reporter",
          "repo_owner" : "nigelhorne",
          "repo_type" : "Git",
          "uses_rt" : true,
-         "ver" : "0.001.0"
+         "ver" : "0.001.1"
       },
       {
          "auth" : "NHORNE",
