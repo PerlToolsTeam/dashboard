@@ -1094,6 +1094,7 @@
       "Log-Dispatch-Email-Sendmail" : "master",
       "Log-Log4perl-Layout-Syslog" : "master",
       "Log::WarnDie" : "",
+      "Mail-DMARC-Reporter" : "master",
       "Mail-Send-DKIM" : "master",
       "Mojolicious-Plugin-Buffer" : "master",
       "NWC2MusicXML" : "master",
