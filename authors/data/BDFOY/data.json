@@ -38,7 +38,7 @@
       "use_travis_com" : 0
    },
    "distribution_ci" : {},
-   "gathered_at" : "2027-01-01T19:45:34Z",
+   "gathered_at" : "2027-01-02T05:56:32Z",
    "modules" : [
       {
          "auth" : "BDFOY",
@@ -152,17 +152,17 @@
             "use_travis" : 1,
             "use_travis_com" : 0
          },
-         "date" : "2026-01-23",
+         "date" : "2027-01-01",
          "dist" : "Net-SSH-Perl",
          "insecure_repo" : false,
-         "name" : "Net-SSH-Perl-2.144",
+         "name" : "Net-SSH-Perl-2.145",
          "repo" : "https://github.com/briandfoy/net-ssh-perl",
          "repo_def_branch" : "master",
          "repo_name" : "net-ssh-perl",
          "repo_owner" : "briandfoy",
          "repo_type" : "Git",
          "uses_rt" : false,
-         "ver" : "2.144"
+         "ver" : "2.145"
       },
       {
          "auth" : "BDFOY",
